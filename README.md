@@ -14,7 +14,7 @@ how many distinct sequences are there, and does the annotation hold up?
 - 1,337 proteins downloaded (FASTA), December 2026
 - Reference: AcrVA2 structure from Moraxella bovoculi (UniProt A0A7M4DUH0,
   PDB 7CI1/7CI2). This is a structural record; the original activity paper
-  is still to be added.
+  is Marino, Nicole D et al. “Translation-dependent degradation of cas12 mRNA triggered by an anti-CRISPR.” Nature vol. 654,8119 (2026): 771-776. doi:10.1038/s41586-026-10440-8
 
 ### Methods
 1. Length summary and histogram (Biopython, pandas, matplotlib)
