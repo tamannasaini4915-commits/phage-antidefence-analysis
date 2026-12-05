@@ -1,0 +1,152 @@
+rep,size,min_len,max_len,reviewed,names
+Q56BW6,164,74,100,1,"generic hairpin name:148, vs.4 / DUF7681 name:11, other name:4, Acb2 (named):1"
+A0ABT4DQU9,73,63,90,0,"generic hairpin name:63, other name:10"
+A0ABY9P8C3,68,71,97,0,"generic hairpin name:66, other name:2"
+A0ABY1I961,45,64,119,0,generic hairpin name:45
+A0A3M2MDK5,45,65,88,0,"generic hairpin name:44, vs.4 / DUF7681 name:1"
+A0A5Q2F2H9,35,74,117,2,"generic hairpin name:30, other name:3, Acb2 (named):2"
+A0A844BJL3,32,68,99,0,"generic hairpin name:23, other name:9"
+A0A0A0RS07,28,117,142,2,"generic hairpin name:21, other name:5, Tad1 (named):2"
+A0AA50HL97,22,78,103,0,generic hairpin name:22
+A0A084JIC3,21,117,128,1,"other name:10, generic hairpin name:10, Tad1 (named):1"
+A0ACH2WK42,17,65,94,0,generic hairpin name:17
+A0A7W6EEJ8,12,94,138,0,"generic hairpin name:11, other name:1"
+Q19CR3,11,74,76,0,"generic hairpin name:10, other name:1"
+V5R9D9,11,78,101,0,generic hairpin name:11
+A0A1L3MQN3,9,79,87,0,generic hairpin name:9
+A0A844GZQ3,9,74,85,0,generic hairpin name:9
+A0ABY7ZM49,8,93,98,0,generic hairpin name:8
+A0A979G626,8,69,77,0,generic hairpin name:8
+B5LPP2,7,53,55,0,generic hairpin name:7
+A0A7D7IYK2,6,93,93,0,generic hairpin name:6
+A0A345KUY9,6,118,120,0,generic hairpin name:6
+A0A7C9QTD2,5,58,82,0,generic hairpin name:5
+C7M973,5,51,56,0,generic hairpin name:5
+A0ABS5X525,4,63,95,0,generic hairpin name:4
+X7F340,4,87,111,0,generic hairpin name:4
+A0A193SRX3,4,74,75,0,generic hairpin name:4
+A0A1I9SDQ7,4,79,80,0,generic hairpin name:4
+U5PVP3,4,123,123,0,generic hairpin name:4
+A0ABW1EAM1,3,70,75,0,generic hairpin name:3
+A0ACH3LC86,3,67,68,0,generic hairpin name:3
+I6S335,3,61,62,0,generic hairpin name:3
+A0A6G6XRS8,3,79,80,0,generic hairpin name:3
+A0A166YAZ4,3,55,55,0,generic hairpin name:3
+A0ABT7FCB0,3,62,63,0,generic hairpin name:3
+A0ABW8ZJG5,3,100,111,0,generic hairpin name:3
+A0A853ILB8,3,102,103,0,generic hairpin name:3
+B2BTN4,2,106,107,0,generic hairpin name:2
+A0A8F2IW27,2,134,151,0,generic hairpin name:2
+A0ABW2GJL7,2,72,75,0,generic hairpin name:2
+S0A5A2,2,114,114,0,generic hairpin name:2
+A0ABV2PIX7,2,99,102,0,generic hairpin name:2
+A0A916Z394,2,62,62,0,generic hairpin name:2
+A0A0M7D0U4,2,121,121,0,generic hairpin name:2
+A0A5C1K7M6,2,193,199,0,generic hairpin name:2
+A0A7D7F1C6,2,76,76,0,other name:2
+J2K2W5,2,83,91,0,generic hairpin name:2
+A0ABX4K157,2,108,108,0,generic hairpin name:2
+A0A249XSR1,2,142,165,0,generic hairpin name:2
+B2BTN5,2,117,117,0,"other name:1, generic hairpin name:1"
+A0A385UEC3,2,82,90,0,generic hairpin name:2
+A0A378RRL5,2,137,137,0,generic hairpin name:2
+A0A1V0DXN3,2,89,94,0,generic hairpin name:2
+A0ABQ3FUD1,2,141,141,0,generic hairpin name:2
+A0A317E889,2,72,75,0,generic hairpin name:2
+A0A317DSN1,2,67,71,0,generic hairpin name:2
+A0ABM5WJX6,2,98,99,0,generic hairpin name:2
+A0ABY4E177,2,107,108,0,generic hairpin name:2
+A0AAE7XG99,2,68,70,0,generic hairpin name:2
+A0A2N5DTZ6,2,78,81,0,generic hairpin name:2
+A0ABQ3DHP7,2,105,110,0,generic hairpin name:2
+A0ACE2J5R2,2,102,103,0,generic hairpin name:2
+A0ABR5FLI2,1,65,65,0,generic hairpin name:1
+M4PQN8,1,188,188,0,other name:1
+W8NWL0,1,80,80,0,generic hairpin name:1
+A0ABS3LA92,1,78,78,0,generic hairpin name:1
+A0ABQ3FRD7,1,328,328,0,generic hairpin name:1
+W7Z1B7,1,121,121,0,generic hairpin name:1
+A0ABR6BBB4,1,113,113,0,generic hairpin name:1
+A0ABR5LTI8,1,112,112,0,generic hairpin name:1
+A0ABS7X5J3,1,107,107,0,generic hairpin name:1
+A0ABU7KD85,1,99,99,0,generic hairpin name:1
+I7DAQ1,1,230,230,0,generic hairpin name:1
+I4A363,1,67,67,0,generic hairpin name:1
+A0ACE3JK56,1,93,93,0,generic hairpin name:1
+A0ACC2ZW78,1,440,440,0,generic hairpin name:1
+A0ABZ0ZX36,1,86,86,0,generic hairpin name:1
+B2ITC1,1,84,84,0,generic hairpin name:1
+F7NK62,1,184,184,0,generic hairpin name:1
+A0ABY6JWT6,1,130,130,0,generic hairpin name:1
+F8JY58,1,101,101,0,generic hairpin name:1
+A0ABP0LYN2,1,462,462,0,other name:1
+A0ABX5DPX2,1,83,83,0,generic hairpin name:1
+A0ABX3X283,1,145,145,0,generic hairpin name:1
+A0ABX2WIB3,1,113,113,0,generic hairpin name:1
+A0ABW4C5Q5,1,130,130,0,generic hairpin name:1
+A0ABW3X1K5,1,69,69,0,generic hairpin name:1
+A0ABV2L4K2,1,135,135,0,generic hairpin name:1
+A0ABU1V9J6,1,117,117,0,generic hairpin name:1
+A0ABT9RMP7,1,72,72,0,generic hairpin name:1
+A0ABT9I9A8,1,120,120,0,generic hairpin name:1
+A0ABP9MXT9,1,65,65,0,generic hairpin name:1
+A0A068NWR3,1,111,111,0,generic hairpin name:1
+A0ABP0LKM5,1,334,334,0,generic hairpin name:1
+A0A1G4UPG4,1,128,128,0,generic hairpin name:1
+A0A2T4JLX7,1,59,59,0,generic hairpin name:1
+A0A2T0SYE3,1,82,82,0,generic hairpin name:1
+A0A2K9V3B0,1,66,66,0,generic hairpin name:1
+A0A1Y0T0Q2,1,134,134,0,generic hairpin name:1
+A0A1Y0STU0,1,203,203,0,generic hairpin name:1
+A0A1R4EH18,1,71,71,0,generic hairpin name:1
+A0A1P8UWE3,1,53,53,0,generic hairpin name:1
+A0A1J0GW61,1,70,70,0,generic hairpin name:1
+A0A1H6ZW72,1,156,156,0,generic hairpin name:1
+A0A1H6W5C0,1,84,84,0,generic hairpin name:1
+A0A1H3W666,1,59,59,0,generic hairpin name:1
+A0A1H3KTC1,1,102,102,0,generic hairpin name:1
+A0A1E3H7C5,1,126,126,0,generic hairpin name:1
+A0A345BP16,1,113,113,0,generic hairpin name:1
+A0A164PLT3,1,71,71,0,generic hairpin name:1
+A0A142F2Q3,1,73,73,0,generic hairpin name:1
+A0A100WBW4,1,108,108,0,other name:1
+A0A0U4JLP2,1,99,99,0,generic hairpin name:1
+A0A0U1KVR7,1,101,101,0,generic hairpin name:1
+A0A0P9HD03,1,61,61,0,generic hairpin name:1
+A0A0P0P1C5,1,67,67,0,generic hairpin name:1
+A0A0M2H5W5,1,220,220,0,generic hairpin name:1
+A0A0L0CDK6,1,1118,1118,0,other name:1
+A0A0K8P9C5,1,112,112,0,generic hairpin name:1
+A0A0K1PMY1,1,72,72,0,generic hairpin name:1
+A0A090S627,1,91,91,0,other name:1
+A0A2U8UM43,1,90,90,0,generic hairpin name:1
+A0A3D9YL25,1,242,242,0,generic hairpin name:1
+A0ABN3RPD4,1,117,117,0,generic hairpin name:1
+A0A5C1AI24,1,138,138,0,generic hairpin name:1
+A0AAW5QZC8,1,117,117,0,generic hairpin name:1
+A0A9X9XDX7,1,81,81,0,generic hairpin name:1
+A0A9E7MUN3,1,105,105,0,generic hairpin name:1
+A0A975L773,1,184,184,0,generic hairpin name:1
+A0A8J3C066,1,84,84,0,generic hairpin name:1
+A0A890V410,1,82,82,0,generic hairpin name:1
+A0A842HFU5,1,245,245,0,generic hairpin name:1
+A0A7X6IA11,1,63,63,0,generic hairpin name:1
+A0A7W6LPI4,1,110,110,0,generic hairpin name:1
+A0A6N6VPE4,1,109,109,0,generic hairpin name:1
+A0A5N0TEE6,1,80,80,0,generic hairpin name:1
+A0A5J6TE31,1,195,195,0,generic hairpin name:1
+A0A5B8KTW3,1,152,152,0,generic hairpin name:1
+A0A3L7A7M0,1,80,80,0,generic hairpin name:1
+A0A542YF33,1,80,80,0,generic hairpin name:1
+A0A517YVP9,1,119,119,0,generic hairpin name:1
+A0A514TUW6,1,108,108,0,generic hairpin name:1
+A0A512JA80,1,116,116,0,generic hairpin name:1
+A0A4Z0V716,1,70,70,0,generic hairpin name:1
+A0A4Y6EF29,1,79,79,0,generic hairpin name:1
+A0A4R6TYZ9,1,73,73,0,generic hairpin name:1
+A0A4Q4GT25,1,101,101,0,generic hairpin name:1
+A0A421DNG0,1,73,73,0,generic hairpin name:1
+A0A411AWH0,1,65,65,0,generic hairpin name:1
+A0A3M2KV62,1,99,99,0,generic hairpin name:1
+A0A3M0HU83,1,111,111,0,generic hairpin name:1
+A0A844GCN7,1,72,72,0,generic hairpin name:1
