@@ -25,3 +25,13 @@ protein" from phage T1 was set aside because its name is not anti-CBASS).
 - Domain match is not activity; nothing here tests CBASS inhibition.
 - InterPro was run on 4 of 12 sequences.
 - Pairwise identity at 33 to 48% is less certain.
+
+## Mechanism context (from published literature, not tested here)
+- Acb1 is reported to degrade cyclic nucleotide signals; Acb2 is reported to
+  sequester cyclic dinucleotides ("sponge"). Different strategies against the
+  same defence system.
+- The Acb2 domain found by InterPro (Pfam PF24729, Acb2/Tad1 hairpin, formerly
+  DUF7681) is also found in Tad1, a protein reported to act against both CBASS
+  and Thoeris. This suggests a link to a future anti-Thoeris module.
+- InterPro found a LigT-like cyclic phosphodiesterase fold in Acb1 proteins.
+  Whether this fold explains the reported degradation activity is not tested here.
