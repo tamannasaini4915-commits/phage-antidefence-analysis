@@ -1,0 +1,166 @@
+IQ-TREE single-core version 3.1.4 for MacOS ARM 64-bit built Sep 10 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Tamannas-MacBook-Air.local (SSE4.2, 16 GB RAM)
+Command: iqtree3 -s module1/results/tree/acrif11_aligned.fasta -m MFP -B 1000 -seed 1 --prefix module1/results/tree/acrif11
+Seed:    1 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Dec  5 21:30:13 2026
+Kernel:  SSE2
+
+NOTE: Consider using the multicore version because your CPU has 10 cores!
+
+Reading alignment file module1/results/tree/acrif11_aligned.fasta ... Fasta format detected
+Reading fasta file: done in 4.81606e-05 secs using 68.52% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000108957 secs using 62.41% CPU
+Alignment has 13 sequences with 209 columns, 170 distinct patterns
+21 parsimony-informative, 79 singleton sites, 108 constant sites
+                Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.3113e-05 secs using 30.5% CPU
+   1  WP_459495982.1   40.67%    passed     98.55%
+   2  WP_509907655.1   52.63%    passed     99.33%
+   3  WP_088552163.1   54.55%    passed     98.22%
+   4  WP_201490494.1   43.06%    passed     97.48%
+   5  WP_134745097.1   33.49%    passed     98.22%
+   6  BAG80428.1       24.88%    passed    100.00%
+   7  EYY45641.1       24.88%    passed    100.00%
+   8  KOA25645.1       46.89%    passed     98.92%
+   9  EIG83223.1       27.27%    passed     99.20%
+  10  WP_407576529.1   48.33%    passed     99.80%
+  11  KEJ70344.1       30.62%    passed     99.81%
+  12  QUN02518.1       36.84%    passed     99.33%
+  13  WP_179967103.1   33.49%    passed     94.56%
+WARNING: 2 sequences contain more than 50% gaps/ambiguity
+****  TOTAL            38.28%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 1.19209e-05 secs using 67.11% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.000 seconds
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -1534.052
+Optimal log-likelihood: -1533.433
+Proportion of invariable sites: 0.167
+Gamma shape alpha: 4.127
+Parameters optimization took 1 rounds (0.035 sec)
+Time for fast ML tree search: 0.170 seconds
+
+NOTE: ModelFinder requires 4 MB RAM!
+ModelFinder will test up to 1232 protein models (sample size: 209 epsilon: 0.100) ...
+Akaike Information Criterion:           VT+G4
+Corrected Akaike Information Criterion: VT+G4
+Bayesian Information Criterion:         VT
+Best-fit model: VT chosen according to BIC
+
+All model information printed to module1/results/tree/acrif11.model.gz
+CPU time for ModelFinder: 9.757 seconds (0h:0m:9s)
+Wall-clock time for ModelFinder: 9.789 seconds (0h:0m:9s)
+Generating 1000 samples for ultrafast bootstrap (seed: 1)...
+
+NOTE: 1 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -1513.909
+Optimal log-likelihood: -1510.025
+Parameters optimization took 1 rounds (0.004 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.00468183 secs using 99.96% CPU
+Computing ML distances took 0.004699 sec (of wall-clock time) 0.004691 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 6.19888e-06 secs using 64.53% CPU
+Constructing RapidNJ tree: done in 1.09673e-05 secs using 82.06% CPU
+Computing RapidNJ tree took 0.000028 sec (of wall-clock time) 0.000020 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -1538.993
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.018 second
+Computing log-likelihood of 98 initial trees ... 0.141 seconds
+Current best score: -1510.025
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -1510.025
+UPDATE BEST LOG-LIKELIHOOD: -1510.025
+UPDATE BEST LOG-LIKELIHOOD: -1510.025
+UPDATE BEST LOG-LIKELIHOOD: -1510.025
+Iteration 10 / LogL: -1510.654 / Time: 0h:0m:10s
+UPDATE BEST LOG-LIKELIHOOD: -1510.025
+Iteration 20 / LogL: -1510.025 / Time: 0h:0m:10s
+Finish initializing candidate tree set (4)
+Current best tree score: -1510.025 / CPU time: 0.718
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -1510.025 / Time: 0h:0m:10s (0h:0m:2s left)
+Iteration 40 / LogL: -1510.025 / Time: 0h:0m:11s (0h:0m:2s left)
+Iteration 50 / LogL: -1510.025 / Time: 0h:0m:11s (0h:0m:1s left)
+Log-likelihood cutoff on original alignment: -1533.440
+UPDATE BEST LOG-LIKELIHOOD: -1510.025
+Iteration 60 / LogL: -1510.025 / Time: 0h:0m:11s (0h:0m:1s left)
+Iteration 70 / LogL: -1510.025 / Time: 0h:0m:12s (0h:0m:1s left)
+UPDATE BEST LOG-LIKELIHOOD: -1510.024
+Iteration 80 / LogL: -1510.025 / Time: 0h:0m:12s (0h:0m:0s left)
+Iteration 90 / LogL: -1510.025 / Time: 0h:0m:12s (0h:0m:0s left)
+Iteration 100 / LogL: -1510.025 / Time: 0h:0m:13s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -1533.063
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.987
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+UPDATE BEST LOG-LIKELIHOOD: -1510.024
+Iteration 110 / LogL: -1510.025 / Time: 0h:0m:13s (0h:0m:3s left)
+Iteration 120 / LogL: -1510.025 / Time: 0h:0m:13s (0h:0m:2s left)
+Iteration 130 / LogL: -1510.025 / Time: 0h:0m:14s (0h:0m:2s left)
+Iteration 140 / LogL: -1510.025 / Time: 0h:0m:14s (0h:0m:2s left)
+Iteration 150 / LogL: -1510.025 / Time: 0h:0m:14s (0h:0m:1s left)
+Log-likelihood cutoff on original alignment: -1533.899
+Iteration 160 / LogL: -1510.025 / Time: 0h:0m:15s (0h:0m:1s left)
+Iteration 170 / LogL: -1510.025 / Time: 0h:0m:15s (0h:0m:1s left)
+UPDATE BEST LOG-LIKELIHOOD: -1510.024
+Iteration 180 / LogL: -1515.612 / Time: 0h:0m:15s (0h:0m:0s left)
+Iteration 190 / LogL: -1510.025 / Time: 0h:0m:16s (0h:0m:0s left)
+Iteration 200 / LogL: -1510.025 / Time: 0h:0m:16s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -1534.566
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.997
+TREE SEARCH COMPLETED AFTER 200 ITERATIONS / Time: 0h:0m:16s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -1510.024
+Optimal log-likelihood: -1510.024
+Parameters optimization took 1 rounds (0.002 sec)
+BEST SCORE FOUND : -1510.024
+Creating bootstrap support values...
+Split supports printed to NEXUS file module1/results/tree/acrif11.splits.nex
+Total tree length: 1.304
+
+Total number of iterations: 200
+CPU time used for tree search: 6.628 sec (0h:0m:6s)
+Wall-clock time used for tree search: 6.654 sec (0h:0m:6s)
+Total CPU time used: 16.416 sec (0h:0m:16s)
+Total wall-clock time used: 16.477 sec (0h:0m:16s)
+
+Computing bootstrap consensus tree...
+Reading input file module1/results/tree/acrif11.splits.nex...
+13 taxa and 142 splits.
+Consensus tree written to module1/results/tree/acrif11.contree
+Reading input trees file module1/results/tree/acrif11.contree
+Log-likelihood of consensus tree: -1510.025
+
+Analysis results written to: 
+  IQ-TREE report:                module1/results/tree/acrif11.iqtree
+  Maximum-likelihood tree:       module1/results/tree/acrif11.treefile
+  Likelihood distances:          module1/results/tree/acrif11.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          module1/results/tree/acrif11.splits.nex
+  Consensus tree:                module1/results/tree/acrif11.contree
+  Screen log file:               module1/results/tree/acrif11.log
+
+Date and Time: Sat Dec  5 21:30:29 2026
