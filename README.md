@@ -65,3 +65,11 @@ Main findings:
 - Add published AcrIF11 and AcrVA2 activity references
 - Alignments and phylogenetic trees per family
 - Modules for anti-restriction, anti-CBASS and anti-Thoeris proteins
+
+### AcrIF11-like tree
+13 representative sequences (90% identity clusters of the 360 AcrIF11-like
+proteins of 80 aa or longer) were aligned with MAFFT and a maximum-likelihood
+tree was built with IQ-TREE 3 (VT model, 1,000 ultrafast bootstraps).
+Figure: results/tree/acrif11_tree.png. The tree is unrooted. Two groups have
+strong support (97 and 98); the order of the middle branches has weak support
+(under 60). Shorter sequences may be placed less reliably.
