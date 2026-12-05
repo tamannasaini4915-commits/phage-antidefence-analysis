@@ -1,0 +1,14 @@
+id,accession,reviewed,name,organism,length
+sp|P13314|ACB2_BPT4,P13314,True,Anti-CBASS protein 2,Enterobacteria phage T4,88
+sp|D9ICP2|ACB1_BPRB1,D9ICP2,True,Anti-CBASS protein Acb1,Escherichia phage RB16,173
+sp|P04533|ACB1_BPT4,P04533,True,Anti-CBASS protein Acb1,Enterobacteria phage T4,152
+tr|A0A097J129|A0A097J129_BPR03,A0A097J129,False,Anti-CBASS protein Acb1,Enterobacteria phage RB3,152
+tr|A0A097J5Q4|A0A097J5Q4_BPR27,A0A097J5Q4,False,Anti-CBASS protein Acb1,Enterobacteria phage RB27,152
+tr|A0A2Z5WLQ9|A0A2Z5WLQ9_BPT2,A0A2Z5WLQ9,False,Anti-CBASS protein Acb1,Enterobacteria phage T2,151
+tr|A0A345AZC2|A0A345AZC2_BPR18,A0A345AZC2,False,Anti-CBASS protein Acb1,Enterobacteria phage RB18,151
+tr|A0A346FJL8|A0A346FJL8_BPT6,A0A346FJL8,False,Anti-CBASS protein Acb1,Enterobacteria phage T6,151
+tr|C3V2D1|C3V2D1_BPR51,C3V2D1,False,Anti-CBASS protein Acb1,Enterobacteria phage RB51,151
+tr|D4Z9U4|D4Z9U4_BPAR1,D4Z9U4,False,Anti-CBASS protein Acb1,Escherichia phage AR1,151
+tr|Q7Y455|Q7Y455_BPRB4,Q7Y455,False,Anti-CBASS protein Acb1,Escherichia phage RB49,154
+tr|Q7Y4Z1|Q7Y4Z1_BPR69,Q7Y4Z1,False,Anti-CBASS protein Acb1,Escherichia phage RB69,151
+tr|Q6XQD8|Q6XQD8_BPT1,Q6XQD8,False,Putative portal protein,Escherichia phage T1,427
